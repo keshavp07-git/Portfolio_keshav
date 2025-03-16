@@ -1,0 +1,87 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import TimeLineElement from "../components/cv/TimeLine.astro";
+---
+
+<BaseLayout title="Resume" sideBarActiveItemID="cv">
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Keshav Prajapati</div>
+  </div>
+
+  <div class="mb-10 text-justify">
+    Passionate about building seamless CI/CD pipelines and developing backend applications with Spring Boot. Aims to integrate AI into CI/CD for automated, error-free deployments. Experienced in real-time DevOps practices and implementing every Spring Boot concept from scratch. Enthusiastic about AI development with Spring AI.
+  </div>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Education</div>
+  </div>
+
+  <div class="time-line-container grid gap-4 mb-10">
+    <TimeLineElement
+      title="Bachelor of Computer Applications"
+      subtitle="[2021] to [2024] at [Shri Ramswaroop Memorial University], [Lucknow], [India]"
+    />
+  </div>
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Projects</div>
+  </div>
+
+  <div class="time-line-container mb-10">
+    <TimeLineElement
+      title="Vprofile App"
+      subtitle="From [January 2025] to [Febuary 2025]"
+    >
+    I have worked on hands-on projects covering automation, cloud migration, and infrastructure management. I started by setting up the Vprofile project on virtual machines, configuring Linux servers with Vagrant and networking. Later, I migrated and re-architected the project on AWS Cloud, utilizing IAM, EC2, ELB, S3, RDS, Auto-scaling, and Route53 for scalability and security. For CI/CD automation, I implemented Jenkins, integrating Nexus, SonarQube, and Slack, and leveraged Ansible for configuration management and deployments. I also set up AWS-native CI/CD pipelines using CodeCommit, CodeBuild, and CodePipeline to deploy on AWS Beanstalk and RDS. Additionally, I containerized the application using Docker and orchestrated it with Kubernetes, managing pods, services, deployments, and auto-scaling. Finally, I automated AWS infrastructure provisioning using Terraform following IaC best practices. These projects strengthened my expertise in DevOps tools, automation, and scalable deployments.
+    </TimeLineElement>
+    <TimeLineElement
+      title="Job Portal App"
+      subtitle="From [October 2024] to [November 2024]"
+    >
+    This Job Portal application is developed using Java Spring Boot, designed to provide a secure, robust, and scalable platform for managing job listings and user profiles. It follows a monolithic architecture with the MVC pattern, ensuring separation of concerns and maintainability. The app is secured using JWT (JSON Web Token) and OAuth2 for authentication and authorization, with Spring AOP (Aspect-Oriented Programming) utilized for cross-cutting concerns like logging and transaction management.
+    </TimeLineElement>
+    <TimeLineElement
+      title="Quiz Microservice"
+      subtitle="From [November 2024] to [December 2024]"
+    >
+    This project involves the conversion of a traditional monolithic quiz application into a microservice-based architecture. The system is now designed with independent, scalable modules, each performing a specific task. The Quiz Service allows for independent quiz creation, while the Question Service provides questions tailored to specific courses. A Service Registry ensures seamless communication between the services, and a Load Balancer optimizes traffic distribution across instances, ensuring high availability and performance.
+  </div>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Certifications</div>
+  </div>
+
+  <ul class="list-disc mx-6 mb-10 grid gap-2">
+    <li>
+      <a href="#" target="_blank"> DevOps Beginners to Advanced with Projects</a>
+    </li>
+    <li>
+      <a href="#" target="_blank"> Developer	and	Technology Job	Simulation</a>
+    </li>
+    <li>
+      <a href="#" target="_blank"> Java Programming , Spring Boot and Microservice</a>
+  </ul>
+
+  <div class="mb-5">
+    <div class="text-3xl w-full font-bold">Skills</div>
+  </div>
+
+  <ul class="list-disc md:columns-5 columns-2 mx-6">
+    <li>Spring Boot</li>
+    <li>Database</li>
+    <li>AWS</li>
+    <li>Vagrant</li>
+    <li>Linux</li>
+    <li>Kubernetes</li>
+    <li>Docker</li>
+    <li>Jenkins</li>
+    <li>Ansible</li>
+    <li>GitHub</li>
+    <li>GitOps</li>
+    <li>Terraform</li>
+    <li>Cloud Formation</li>
+    <li>Problem Solving</li>
+    <li>Data Structures and Algorithms</li>
+    <li>Computer Networks</li>
+    <li>Software Engineering</li>
+  </ul>
+</BaseLayout>
