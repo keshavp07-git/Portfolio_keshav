@@ -9,33 +9,43 @@ import HorizontalCard from "../components/HorizontalCard.astro";
  
 <div class="divider my-0"></div>
 <HorizontalCard
-  title="Vprofile App"
+  title="Social Media App"
   img="/devops.jpg"
-  desc="I have worked on hands-on projects covering automation, cloud migration, and infrastructure management. I started by setting up the Vprofile project on virtual machines, configuring Linux servers with Vagrant and networking. Later, I migrated and re-architected the project on AWS Cloud, utilizing IAM, EC2, ELB, S3, RDS, Auto-scaling, and Route53 for scalability and security. For CI/CD automation, I implemented Jenkins, integrating Nexus, SonarQube, and Slack, and leveraged Ansible for configuration management and deployments. I also set up AWS-native CI/CD pipelines using CodeCommit, CodeBuild, and CodePipeline to deploy on AWS Beanstalk and RDS. Additionally, I containerized the application using Docker and orchestrated it with Kubernetes, managing pods, services, deployments, and auto-scaling. Finally, I automated AWS infrastructure provisioning using Terraform following IaC best practices. These projects strengthened my expertise in DevOps tools, automation, and scalable deployments."
+  desc="I have worked on hands-on projects covering automation, cloud migration, and infrastructure management. I started by setting up the Social Media App project on virtual machines, configuring Linux servers with Vagrant and networking. Later, I migrated and re-architected the project on AWS Cloud, utilizing IAM, EC2, ELB, S3, RDS, Auto-scaling, and Route53 for scalability and security. For CI/CD automation, I implemented Jenkins, integrating Nexus, SonarQube, and Slack, and leveraged Ansible for configuration management and deployments. I also set up AWS-native CI/CD pipelines using CodeCommit, CodeBuild, and CodePipeline to deploy on AWS Beanstalk and RDS. Additionally, I containerized the application using Docker and orchestrated it with Kubernetes, managing pods, services, deployments, and auto-scaling. Finally, I automated AWS infrastructure provisioning using Terraform following IaC best practices. These projects strengthened my expertise in DevOps tools, automation, and scalable deployments."
   url="https://github.com/keshavp07-git/vprofile-project/tree/master"
   badge="DevOps" 
 />
-<div class="divider my-0"></div>
+
 <HorizontalCard
-  title="Vprofile GitOps"
+  title="Social Media App"
+  img="/devops.jpg"
+  desc="I containerized a microservices-based e-commerce app (E-Mart) using Docker and managed service orchestration with Docker Compose. Set up NGINX as a reverse proxy for efficient traffic routing. Built and deployed a complete CI/CD pipeline on AWS using CodePipeline, CodeBuild, and CodeDeploy to automate builds, testing, and rolling deployments with zero downtime and automatic rollback. Improved system reliability with environment-specific configurations, health checks, and auto-restart policies—enhancing deployment speed and operational efficiency."
+  url="https://github.com/keshavp07-git/emartapp-microservices"
+  badge="DevOps" 
+/>
+
+<HorizontalCard
+  title="Social Media App with GitOps"
   img="/git.jpg"
-  desc="In my GitOps implementation for the Vprofile project, I automated infrastructure provisioning and application deployment using GitHub Actions, Terraform, and Kubernetes. I set up GitHub Secrets to manage sensitive configurations and created staging and main workflows for Terraform code execution. The workflow included Docker build and publish steps, followed by deploying the application to Amazon EKS. This approach ensured declarative infrastructure management, streamlined deployments, and maintained version control for infrastructure changes, enhancing automation, security, and reliability in the deployment pipeline."
+  desc="In my GitOps implementation for the Social Media App project, I automated infrastructure provisioning and application deployment using GitHub Actions, Terraform, and Kubernetes. I set up GitHub Secrets to manage sensitive configurations and created staging and main workflows for Terraform code execution. The workflow included Docker build and publish steps, followed by deploying the application to Amazon EKS. This approach ensured declarative infrastructure management, streamlined deployments, and maintained version control for infrastructure changes, enhancing automation, security, and reliability in the deployment pipeline."
   url="https://github.com/keshavp07-git/Vprofile-gitops-Based"
   badge="DevOps"
 />
-</div>
+
 <HorizontalCard
-title="Job Portal App"
+title="Job Portal Rest API"
 img="/job_portal.webp"
 desc="This Job Portal application is developed using Java Spring Boot, designed to provide a secure, robust, and scalable platform for managing job listings and user profiles. It follows a monolithic architecture with the MVC pattern, ensuring separation of concerns and maintainability. The app is secured using JWT (JSON Web Token) and OAuth2 for authentication and authorization, with Spring AOP (Aspect-Oriented Programming) utilized for cross-cutting concerns like logging and transaction management."
 url="https://github.com/keshavp07-git/Job-App-Rest/tree/master"
 badge="Java (Spring Boot)"
 />
-  <HorizontalCard
-    title="Quiz Microservice"
-    img="/quiz.webp"
-    desc="This project involves the conversion of a traditional monolithic quiz application into a microservice-based architecture. The system is now designed with independent, scalable modules, each performing a specific task. The Quiz Service allows for independent quiz creation, while the Question Service provides questions tailored to specific courses. A Service Registry ensures seamless communication between the services, and a Load Balancer optimizes traffic distribution across instances, ensuring high availability and performance."
-    url="https://github.com/keshavp07-git/quizapp-microservice/tree/master"
-    badge="Java (Spring Boot)"
-  />
+
+<HorizontalCard
+  title="Quiz Microservice"
+  img="/quiz.webp"
+  desc="This project involves the conversion of a traditional monolithic quiz application into a microservice-based architecture. The system is now designed with independent, scalable modules, each performing a specific task. The Quiz Service allows for independent quiz creation, while the Question Service provides questions tailored to specific courses. A Service Registry ensures seamless communication between the services, and a Load Balancer optimizes traffic distribution across instances, ensuring high availability and performance."
+  url="https://github.com/keshavp07-git/quizapp-microservice/tree/master"
+  badge="Java (Spring Boot)"
+/>
+</div>  
 </BaseLayout>
